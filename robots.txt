@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://aliamam279-glitch.github.io/ali-refaat-icloud/sitemap.xml
