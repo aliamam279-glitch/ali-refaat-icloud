@@ -6,70 +6,77 @@
       "name": "Apple Mobile Device Support (64-bit)",
       "description": "Apple iPhone and iOS USB driver package",
       "version": "1.0",
+      "subFolder": "Apple",
       "fileName": "AppleMobileDeviceSupport64.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/AppleMobileDeviceSupport64.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/AppleMobileDeviceSupport64.zip",
       "sha256": "47425C0A6C3DD0AB1D2DFBC8DF744BE303263B029377D88F81E3A8B508F55CBF",
-      "archive": true
+      "extractZip": true
     },
     {
       "id": "adb",
       "name": "Minimal ADB and Fastboot v1.4.3",
       "description": "ADB and Fastboot drivers and platform tools v1.4.3",
       "version": "1.4.3",
+      "subFolder": "ADB_Fastboot",
       "fileName": "minimal_adb_fastboot_v1.4.3.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/minimal_adb_fastboot_v1.4.3.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/minimal_adb_fastboot_v1.4.3.zip",
       "sha256": "3C918EBFA341C874F5481181BC98BFE4C710E5C8CDC6F0B9C753E08644AEABC6",
-      "archive": true
+      "extractZip": true
     },
     {
       "id": "samsung",
       "name": "Samsung USB Drivers",
       "description": "Samsung mobile USB driver package",
       "version": "1.9.5",
+      "subFolder": "Samsung",
       "fileName": "DRIVER_SAMSUNG_USB_CHUYENGSM.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/DRIVER_SAMSUNG_USB_CHUYENGSM.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/DRIVER_SAMSUNG_USB_CHUYENGSM.zip",
       "sha256": "86EBA478AAF072F473887F7B3066EA2042F96D62A74198DEFB2C6CF13E8599B6",
-      "archive": true
+      "extractZip": true
     },
     {
       "id": "qualcomm",
       "name": "Qualcomm & MTK USB Driver 2.0.1",
       "description": "Qualcomm and MediaTek USB driver package v2.0.1",
       "version": "2.0.1",
+      "subFolder": "Qualcomm",
       "fileName": "Driver_Qualcomm_Mtk_2.0.1.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver_Qualcomm_Mtk_2.0.1.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver_Qualcomm_Mtk_2.0.1.zip",
       "sha256": "AEE467CA121A750F9904F699D601E83C21252F0313AC1680F60360A4B35FDA0D",
-      "archive": true
+      "extractZip": true
     },
     {
       "id": "qualcomm-setup",
       "name": "Qualcomm USB Driver Setup 10037.3",
       "description": "Qualcomm USB driver installer package v10037.3",
       "version": "10037.3",
+      "subFolder": "Qualcomm",
       "fileName": "Driver_Qualcomm_Setup_Installer-10037.3.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver_Qualcomm_Setup_Installer-10037.3.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver_Qualcomm_Setup_Installer-10037.3.zip",
       "sha256": "BFF8A7688EABC315FB66E410FDF90879B2CD99F8610198BC4001E169DE550D3E",
-      "archive": true
+      "extractZip": true
     },
     {
       "id": "spd",
       "name": "Spreadtrum / SPD NPI USB Driver 1.4",
       "description": "Spreadtrum / Unisoc NPI USB driver package v1.4",
       "version": "1.4",
+      "subFolder": "SPD",
       "fileName": "Driver_SPRD_NPI_USB_1.4.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver_SPRD_NPI_USB_1.4.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver_SPRD_NPI_USB_1.4.zip",
       "sha256": "0842233DF823E2FB32106FAFF81EC12C13978163D443E0F4756CD61E29B48B60",
-      "archive": true
+      "extractZip": true
     },
     {
       "id": "mtk",
       "name": "MediaTek (MTK) USB Fix Driver",
       "description": "MediaTek USB fix driver package",
       "version": "1.0",
+      "subFolder": "MTK",
       "fileName": "Driver-Mtk-Fix-ChuyenMobileGsm.zip",
-      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver-Mtk-Fix-ChuyenMobileGsm.zip",
+      "downloadUrl": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/Driver-Mtk-Fix-ChuyenMobileGsm.zip",
       "sha256": "9FE9B1EF5320EEC302BABE0BBB189BB28DE353EDB70414824C18739393FA7C91",
-      "archive": true
+      "extractZip": true
     }
   ]
 }
