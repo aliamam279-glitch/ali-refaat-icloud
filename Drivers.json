@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "drivers": [
+    {
+      "id": "samsung",
+      "name": "Samsung USB Driver",
+      "description": "Samsung mobile devices USB driver package",
+      "version": "1.9.5.0",
+      "url": "https://github.com/aliamam279-glitch/ali-refaat-icloud/releases/download/drivers-v1/SAMSUNG_USB_Driver_for_Mobile_Phones_v1.9.5.0.zip",
+      "sha256": "64CD39FE4EC9D38ED6245ECD45388F56491FBA9BBD0022EC951D1F84FAA69AF4",
+      "archive": true
+    }
+  ]
+}
